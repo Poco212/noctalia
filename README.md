@@ -23,18 +23,44 @@ Noctalia is a customizable Wayland desktop shell available directly in Radova Li
 | Last Updated      |               |   
  
 
-| Dependencies      | Make Dependencies   | Optional Dependencies | Check Dependencies  | Required By  | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| bash      |                     |                       |                     |              |
-| cairo       |                     |                       |                     |              |
-| curl          |                     |                       |                     |              |
-| fontconfig        |                     |                       |                     |              |
-|freetype2      |                     |                       |                     |              |
-| git      |                     |                       |                     |              |
-| glib2    |                     |                       |                     |              |
-| glibc       |                     |                       |                     |              |
-|harfbuzz   |                     |                       |                     |              |
-| hicolor-icon-theme    |                     |                       |                     |              |
+| Dependencies          | Make Dependencies   | Optional Dependencies | Check Dependencies  | Required By         | 
+|-----------------------|---------------------|-----------------------| --------------------| --------------------|
+| bash                  | meson               |                       |                     | noctalia-greeter    |
+| cairo                 | nlohmann-json       |                       |                     |                     |
+| curl                  | stb                 |                       |                     |                     |
+| fontconfig            |wayland-protocols    |                       |                     |                     |
+|freetype2              |                     |                       |                     |                     |
+| git                   |                     |                       |                     |                     |
+| glib2                 |                     |                       |                     |                     |
+| glibc                 |                     |                       |                     |                     |
+|harfbuzz               |                     |                       |                     |                     |
+| hicolor-icon-theme    |                     |                       |                     |                     |
+| jemalloc              |                     |                       |                     |                     |
+| libgcc                |                     |                       |                     |                     |
+| libglvnd              |                     |                       |                     |                     |
+| libical               |                     |                       |                     |                     |
+| libjxl                |                     |                       |                     |                     |
+| libpipewire           |                     |                       |                     |                     |
+| libqalculate          |                     |                       |                     |                     |
+| librsvg               |                     |                       |                     |                     |
+| libsecret             |                     |                       |                     |                     |
+| libsndfile            |                     |                       |                     |                     |
+| libsodium             |                     |                       |                     |                     |
+| libstdc++             |                     |                       |                     |                     |
+| libwebp               |                     |                       |                     |                     |
+| libwireplumber        |                     |                       |                     |                     |
+| libxkbcommon          |                     |                       |                     |                     |
+| libxml2               |                     |                       |                     |                     |
+| md4c                  |                     |                       |                     |                     |
+| pam                   |                     |                       |                     |                     |
+| pango                 |                     |                       |                     |                     |
+| polkit                |                     |                       |                     |                     |
+| sdbus-cpp             |                     |                       |                     |                     |
+| tomlplusplus          |                     |                       |                     |                     |
+| wayland               |                     |                       |                     |                     |
+| ddcutil               |                     |                       |                     |                     |
+| power-profiles-daemon |                     |                       |                     |                     |
+| upower                |                     |                       |                     |                     |
 
 # Actions
 [Report](https://github.com/radova-packs/tracker/issues)
