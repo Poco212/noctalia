@@ -1,11 +1,10 @@
-# Package name
+# Noctalia
 
-**Package Lead**
+**A Family of Native Wayland Projects**
 
 ![Project Screenshot](assets/image/readme.webp)
 
-Package description
-
+Noctalia is a customizable Wayland desktop shell available directly in Radova Linux. Built with Wayland and OpenGL ES without Qt or GTK dependencies, it provides bars, widgets, a dock, launcher, control center, notifications, wallpaper-driven theming, and a lock screen for Wayland compositors like Niri, Hyprland, Sway, and Labwc.
 [!See Documentation]( https://packer.radova/package-name )
 
 # Metadata
