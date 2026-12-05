@@ -25,7 +25,10 @@
 		"destination": "github-release"
 	},
 	"configs": {
-		"configs/bar.toml": "/etc/xdg/noctalia/bar.toml"
+		"configs/bar.toml": "/etc/xdg/noctalia/bar.toml",
+		"configs/dock.toml": "/etc/xdg/noctalia/dock.toml",
+		"configs/settings.toml": "/etc/xdg/noctalia/settings.toml",
+		"configs/shell.toml": "/etc/xdg/noctalia/shell.toml"
 	},
 	"assets": {}
 }
